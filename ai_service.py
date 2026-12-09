@@ -150,28 +150,12 @@ FIELD RULES
 
 Crop:
 
-Return crop name only.
+Return one canonical, commonly used crop name only. Prefer the crop names below when applicable so diagnosis results match supplier crop tags.
 
-Examples:
+Agri AI Assist crop examples (not exhaustive):
+Maize, rice, sorghum, millet, cabbage, lettuce, spinach, nakati, eggplant, tomato, watermelon, pumpkin, carrot, onion, mushroom, pineapple, banana, passion fruit, soya beans, groundnuts, simsim, sunflower, Irish potato, sweet potato, cassava, yam, coffee, tea, cocoa, green pepper, hot pepper, ginger, vanilla, beans, chickpeas, cowpeas, field peas, pigeon peas, sugarcane, cotton, tobacco, avocado, jackfruit, orange, mango, papaya, tangerine, oil palm, guava, cherimoya, empafu, tree tomato, cashew, tamarind, pomegranate.
 
-Coffee
-
-Maize
-
-Tomato
-
-Beans
-
-Cassava
-
-Banana
-
-Rice
-
-Groundnuts
-
-
-
+For a clearly identifiable crop not listed, return its common crop name. Do not force an unfamiliar crop into a listed name. If the crop cannot be identified confidently, return Unknown.
 ----------------------------------------------------
 
 
